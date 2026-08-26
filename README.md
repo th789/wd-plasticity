@@ -2,7 +2,7 @@
 
 > [Paper](https://arxiv.org/pdf/2602.11137) (ICML 2026)
 
-This repo contains the code used for pretraining, finetuning, evaluating, and analyzing the language models studied in this project.
+This repo contains the code used for pretraining, finetuning, and evaluating the language models studied in this paper.
 
 ## Repo layout
 
@@ -19,5 +19,3 @@ This repo contains the code used for pretraining, finetuning, evaluating, and an
 
 
 > Note: The different modules may require different Python virtual environments — see each subfolder's own README for setup and usage instructions.
-
-# wd-plasticity
