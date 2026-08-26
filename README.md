@@ -1,6 +1,6 @@
 # Weight Decay Improves Language Model Plasticity
 
-> [Paper](https://arxiv.org/pdf/2602.11137) (ICML 2026)
+> Paper: [Weight Decay Improves Language Model Plasticity](https://arxiv.org/pdf/2602.11137), ICML 2026
 
 This repo contains the code used for pretraining, finetuning, and evaluating the language models studied in this paper.
 
